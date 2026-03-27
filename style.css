@@ -1,0 +1,29 @@
+.lecteur {
+  position: relative;
+  display: inline-block; 
+}
+.btn-play {
+  position: absolute;
+  top: 170px;   
+  left: 465px; 
+  motion-rotation: reverse;
+}
+.btn-stop {
+    position: absolute;
+    top: 170px;
+    left: 400px;
+}
+
+#btn-suivant {
+    position:absolute;
+    top:  170px;
+    left: 530px;
+}
+
+#pochette {
+    position: absolute;
+    top:  82px;
+    left: 125px;
+    width: 225px; 
+    height: 190px;
+}
